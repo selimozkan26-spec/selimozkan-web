@@ -1,0 +1,839 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Selim Özkan | Gayrimenkul &amp; Arsa Portföy Yönetimi</title>
+  <meta name="description" content="Ankara ve çevre illerde konut, ticari ve karma kullanım imarlı nitelikli arsa portföyleri ve kat karşılığı proje geliştirme danışmanlığı.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://selimozkan.com/">
+
+  <!-- Open Graph / Kurumsal Paylaşım Kartı -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="tr_TR">
+  <meta property="og:url" content="https://selimozkan.com/">
+  <meta property="og:site_name" content="Selim Özkan | Gayrimenkul &amp; Arsa Portföy Yönetimi">
+  <meta property="og:title" content="Selim Özkan | Gayrimenkul &amp; Arsa Portföy Yönetimi">
+  <meta property="og:description" content="Ankara başta olmak üzere yüksek gelişim potansiyeline sahip bölgelerde imarlı arsa portföyleri ve kat karşılığı proje geliştirme.">
+
+  <!-- Inline SVG Favicon -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%230B1320'/%3E%3Crect x='3' y='3' width='58' height='58' rx='9' fill='none' stroke='%23C5A059' stroke-width='2'/%3E%3Ctext x='32' y='41' text-anchor='middle' font-family='Georgia,serif' font-size='24' font-weight='600' fill='%23D4AF37' letter-spacing='1'%3ES%C3%96%3C/text%3E%3C/svg%3E">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Schema.org Kurumsal Güven Verisi -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ProfessionalService",
+    "name": "Selim Özkan — Gayrimenkul & Arsa Portföy Yönetimi",
+    "description": "Ankara ve çevre illerde konut, ticari ve karma kullanım imarlı nitelikli arsa portföyleri ve kat karşılığı proje geliştirme danışmanlığı.",
+    "url": "https://selimozkan.com/",
+    "email": "selim@selimozkan.com",
+    "areaServed": {
+      "@type": "AdministrativeArea",
+      "name": "Ankara, Türkiye"
+    },
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Ankara",
+      "addressCountry": "TR"
+    },
+    "contactPoint": [
+      {
+        "@type": "ContactPoint",
+        "email": "selim@selimozkan.com",
+        "contactType": "sales",
+        "availableLanguage": ["Turkish"]
+      },
+      {
+        "@type": "ContactPoint",
+        "email": "info@selimozkan.com",
+        "contactType": "customer service",
+        "availableLanguage": ["Turkish"]
+      }
+    ]
+  }
+  </script>
+
+  <style>
+    :root {
+      --bg-primary: #0b1320;
+      --bg-secondary: #111c2d;
+      --bg-card: rgba(17, 28, 45, 0.78);
+      --bg-card-hover: rgba(22, 35, 56, 0.92);
+      --border-subtle: rgba(197, 160, 89, 0.18);
+      --border-strong: rgba(212, 175, 55, 0.42);
+      --gold: #c5a059;
+      --gold-bright: #d9b86c;
+      --gold-soft: rgba(197, 160, 89, 0.12);
+      --text-primary: #f4f6f9;
+      --text-secondary: #b1bccd;
+      --text-muted: #7f8fa6;
+      --font-serif: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
+      --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      --shadow-card: 0 20px 45px rgba(4, 8, 15, 0.45);
+      --radius-lg: 18px;
+      --radius-md: 12px;
+      --radius-sm: 8px;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      background-color: var(--bg-primary);
+    }
+
+    body {
+      font-family: var(--font-sans);
+      background-color: var(--bg-primary);
+      color: var(--text-primary);
+      line-height: 1.65;
+      min-height: 100vh;
+      overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
+      position: relative;
+    }
+
+    /* Subtle architectural blueprint grid & radial glow */
+    .bg-grid {
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 0;
+      background-image:
+        radial-gradient(ellipse 75% 50% at 50% -10%, rgba(197, 160, 89, 0.14), transparent 65%),
+        radial-gradient(ellipse 55% 45% at 88% 78%, rgba(30, 58, 95, 0.28), transparent 70%),
+        linear-gradient(to right, rgba(255, 255, 255, 0.025) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(255, 255, 255, 0.025) 1px, transparent 1px);
+      background-size: 100% 100%, 100% 100%, 64px 64px, 64px 64px;
+    }
+
+    .bg-grid::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(circle at 50% 45%, transparent 35%, rgba(7, 12, 21, 0.72) 100%);
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 0 24px;
+      position: relative;
+      z-index: 1;
+    }
+
+    /* Top Header */
+    header {
+      padding: 24px 0;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+      backdrop-filter: blur(10px);
+      background: rgba(11, 19, 32, 0.65);
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      text-decoration: none;
+      color: inherit;
+    }
+
+    .monogram {
+      width: 46px;
+      height: 46px;
+      flex-shrink: 0;
+    }
+
+    .brand-text {
+      display: flex;
+      flex-direction: column;
+      line-height: 1.2;
+    }
+
+    .brand-name {
+      font-family: var(--font-serif);
+      font-size: 1.38rem;
+      font-weight: 600;
+      letter-spacing: 0.1em;
+      color: var(--text-primary);
+    }
+
+    .brand-subtitle {
+      font-size: 0.73rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--gold);
+      font-weight: 500;
+      margin-top: 2px;
+    }
+
+    .header-actions {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+    }
+
+    .status-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 0.78rem;
+      color: var(--text-secondary);
+      background: rgba(255, 255, 255, 0.03);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      padding: 6px 14px;
+      border-radius: 999px;
+      white-space: nowrap;
+    }
+
+    .status-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: var(--gold);
+      box-shadow: 0 0 10px rgba(217, 184, 108, 0.8);
+    }
+
+    .btn-header {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 0.84rem;
+      font-weight: 600;
+      color: var(--bg-primary);
+      background: linear-gradient(135deg, var(--gold-bright), var(--gold));
+      padding: 9px 18px;
+      border-radius: var(--radius-sm);
+      text-decoration: none;
+      transition: transform 0.2s ease, box-shadow 0.2s ease, filter 0.2s ease;
+      white-space: nowrap;
+    }
+
+    .btn-header:hover {
+      transform: translateY(-1px);
+      box-shadow: 0 8px 20px rgba(197, 160, 89, 0.25);
+      filter: brightness(1.06);
+    }
+
+    /* Hero Section */
+    .hero {
+      padding: 86px 0 64px;
+      text-align: center;
+      max-width: 860px;
+      margin: 0 auto;
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 0.76rem;
+      font-weight: 600;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--gold-bright);
+      margin-bottom: 24px;
+    }
+
+    .eyebrow::before,
+    .eyebrow::after {
+      content: "";
+      width: 28px;
+      height: 1px;
+      background: linear-gradient(90deg, transparent, var(--gold));
+    }
+
+    .eyebrow::after {
+      background: linear-gradient(90deg, var(--gold), transparent);
+    }
+
+    .hero h1 {
+      font-family: var(--font-serif);
+      font-size: clamp(2.35rem, 5vw, 3.85rem);
+      font-weight: 600;
+      line-height: 1.12;
+      letter-spacing: -0.01em;
+      color: var(--text-primary);
+      margin-bottom: 24px;
+    }
+
+    .hero h1 span {
+      color: var(--gold-bright);
+    }
+
+    .hero-desc {
+      font-size: clamp(1rem, 1.5vw, 1.12rem);
+      color: var(--text-secondary);
+      max-width: 720px;
+      margin: 0 auto 38px;
+      font-weight: 400;
+      line-height: 1.75;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: center;
+      gap: 14px;
+    }
+
+    .btn-primary,
+    .btn-secondary {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      padding: 14px 26px;
+      border-radius: var(--radius-sm);
+      font-size: 0.94rem;
+      font-weight: 600;
+      text-decoration: none;
+      transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease, background-color 0.2s ease;
+    }
+
+    .btn-primary {
+      background: linear-gradient(135deg, var(--gold-bright), var(--gold));
+      color: var(--bg-primary);
+      box-shadow: 0 12px 30px rgba(197, 160, 89, 0.22);
+    }
+
+    .btn-primary:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 16px 36px rgba(197, 160, 89, 0.34);
+    }
+
+    .btn-secondary {
+      background: rgba(255, 255, 255, 0.03);
+      color: var(--text-primary);
+      border: 1px solid var(--border-strong);
+    }
+
+    .btn-secondary:hover {
+      transform: translateY(-2px);
+      background: var(--gold-soft);
+      border-color: var(--gold-bright);
+    }
+
+    /* Section Divider */
+    .divider {
+      height: 1px;
+      width: 100%;
+      background: linear-gradient(90deg, transparent, var(--border-subtle), transparent);
+      margin: 16px 0 64px;
+    }
+
+    /* Expertise Cards */
+    .section-head {
+      text-align: center;
+      margin-bottom: 36px;
+    }
+
+    .section-kicker {
+      font-size: 0.74rem;
+      text-transform: uppercase;
+      letter-spacing: 0.18em;
+      color: var(--gold);
+      font-weight: 600;
+      margin-bottom: 8px;
+    }
+
+    .section-title {
+      font-family: var(--font-serif);
+      font-size: clamp(1.75rem, 3vw, 2.3rem);
+      font-weight: 600;
+      color: var(--text-primary);
+    }
+
+    .cards-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 22px;
+      margin-bottom: 68px;
+    }
+
+    .card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-lg);
+      padding: 30px 26px;
+      box-shadow: var(--shadow-card);
+      transition: transform 0.25s ease, border-color 0.25s ease, background-color 0.25s ease;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .card::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 2px;
+      background: linear-gradient(90deg, transparent, var(--gold), transparent);
+      opacity: 0.45;
+      transition: opacity 0.25s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-4px);
+      border-color: var(--border-strong);
+      background: var(--bg-card-hover);
+    }
+
+    .card:hover::before {
+      opacity: 1;
+    }
+
+    .card-icon {
+      width: 44px;
+      height: 44px;
+      border-radius: 10px;
+      background: var(--gold-soft);
+      border: 1px solid rgba(197, 160, 89, 0.28);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--gold-bright);
+      margin-bottom: 20px;
+    }
+
+    .card h3 {
+      font-family: var(--font-serif);
+      font-size: 1.4rem;
+      font-weight: 600;
+      color: var(--text-primary);
+      margin-bottom: 10px;
+      line-height: 1.25;
+    }
+
+    .card p {
+      font-size: 0.92rem;
+      color: var(--text-secondary);
+      line-height: 1.7;
+    }
+
+    /* Contact Panel */
+    .contact-card {
+      background: linear-gradient(155deg, rgba(17, 28, 45, 0.94), rgba(11, 19, 32, 0.96));
+      border: 1px solid var(--border-strong);
+      border-radius: var(--radius-lg);
+      padding: 44px 40px;
+      box-shadow: var(--shadow-card);
+      margin-bottom: 52px;
+    }
+
+    .contact-top {
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 20px;
+      padding-bottom: 28px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.07);
+      margin-bottom: 28px;
+    }
+
+    .contact-top h2 {
+      font-family: var(--font-serif);
+      font-size: clamp(1.8rem, 3vw, 2.3rem);
+      font-weight: 600;
+      line-height: 1.2;
+      margin-top: 6px;
+    }
+
+    .location-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 8px 16px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      color: var(--text-secondary);
+      font-size: 0.84rem;
+      font-weight: 500;
+    }
+
+    .location-badge svg {
+      color: var(--gold-bright);
+    }
+
+    .emails-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 18px;
+      margin-bottom: 24px;
+    }
+
+    .email-box {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      background: rgba(255, 255, 255, 0.025);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      border-radius: var(--radius-md);
+      padding: 18px 20px;
+      transition: border-color 0.2s ease, background-color 0.2s ease;
+    }
+
+    .email-box:hover {
+      border-color: var(--border-strong);
+      background: rgba(197, 160, 89, 0.05);
+    }
+
+    .email-meta {
+      min-width: 0;
+    }
+
+    .email-label {
+      display: block;
+      font-size: 0.74rem;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: var(--gold);
+      font-weight: 600;
+      margin-bottom: 4px;
+    }
+
+    .email-link {
+      font-size: 1.02rem;
+      font-weight: 600;
+      color: var(--text-primary);
+      text-decoration: none;
+      word-break: break-all;
+    }
+
+    .email-link:hover {
+      color: var(--gold-bright);
+    }
+
+    .copy-btn {
+      flex-shrink: 0;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: rgba(255, 255, 255, 0.05);
+      color: var(--text-secondary);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      border-radius: var(--radius-sm);
+      padding: 8px 12px;
+      font-family: var(--font-sans);
+      font-size: 0.76rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+    }
+
+    .copy-btn:hover {
+      background: var(--gold-soft);
+      color: var(--gold-bright);
+      border-color: var(--border-strong);
+    }
+
+    .copy-btn.copied {
+      background: rgba(46, 160, 67, 0.16);
+      color: #7ee787;
+      border-color: rgba(46, 160, 67, 0.45);
+    }
+
+    .contact-note {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      font-size: 0.88rem;
+      color: var(--text-muted);
+      background: rgba(255, 255, 255, 0.02);
+      border-left: 2px solid var(--gold);
+      padding: 12px 16px;
+      border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+    }
+
+    /* Footer */
+    footer {
+      border-top: 1px solid rgba(255, 255, 255, 0.06);
+      padding: 26px 0 40px;
+      text-align: center;
+      color: var(--text-muted);
+      font-size: 0.82rem;
+    }
+
+    footer p + p {
+      margin-top: 6px;
+      font-size: 0.76rem;
+      opacity: 0.75;
+    }
+
+    /* Responsive */
+    @media (max-width: 900px) {
+      .cards-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .emails-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .status-pill {
+        display: none;
+      }
+    }
+
+    @media (max-width: 600px) {
+      .container {
+        padding: 0 18px;
+      }
+
+      .hero {
+        padding: 58px 0 44px;
+      }
+
+      .brand-name {
+        font-size: 1.18rem;
+      }
+
+      .brand-subtitle {
+        font-size: 0.65rem;
+      }
+
+      .btn-header {
+        padding: 8px 13px;
+        font-size: 0.78rem;
+      }
+
+      .contact-card {
+        padding: 28px 22px;
+      }
+
+      .email-box {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+
+      .copy-btn {
+        align-self: flex-start;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="bg-grid" aria-hidden="true"></div>
+
+  <header>
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="Selim Özkan Ana Sayfa">
+        <svg class="monogram" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <rect x="2" y="2" width="60" height="60" rx="12" fill="#111C2D" stroke="#C5A059" stroke-width="1.8"/>
+          <rect x="7" y="7" width="50" height="50" rx="8" stroke="#C5A059" stroke-opacity="0.28" stroke-width="1"/>
+          <text x="32" y="40" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="22" font-weight="600" fill="#D9B86C" letter-spacing="1.5">SÖ</text>
+        </svg>
+        <span class="brand-text">
+          <span class="brand-name">SELİM ÖZKAN</span>
+          <span class="brand-subtitle">Gayrimenkul &amp; Arsa Portföy Yönetimi</span>
+        </span>
+      </a>
+
+      <div class="header-actions">
+        <span class="status-pill">
+          <span class="status-dot" aria-hidden="true"></span>
+          Ankara &amp; Çevre İller • Kurumsal Portföy
+        </span>
+        <a href="#iletisim" class="btn-header">İletişime Geç</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top" class="container">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="eyebrow">Kurumsal Gayrimenkul &amp; Arsa Geliştirme</div>
+      <h1 id="hero-title">Nitelikli Arsa Portföyleri ve <span>Kat Karşılığı Proje Geliştirme</span></h1>
+      <p class="hero-desc">
+        Ankara başta olmak üzere yüksek gelişim potansiyeline sahip bölgelerde; konut, ticari ve karma kullanım imarlı arsaların kurumsal inşaat firmaları ve yatırımcılarla buluşturulması süreçlerini şeffaf, veriye dayalı ve doğrudan mülkiyet/yetki prensibiyle yönetiyoruz.
+      </p>
+      <div class="hero-actions">
+        <a class="btn-primary" href="mailto:selim@selimozkan.com?subject=Kurumsal%20Arsa%20Portf%C3%B6y%20Talebi">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="2" y="4" width="20" height="16" rx="2"/>
+            <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/>
+          </svg>
+          Kurumsal Portföy &amp; Katalog Talep Edin
+        </a>
+        <a class="btn-secondary" href="mailto:info@selimozkan.com?subject=Bilgi%20ve%20%C4%B0leti%C5%9Fim">
+          Genel İletişim (info@selimozkan.com)
+        </a>
+      </div>
+    </section>
+
+    <div class="divider" role="presentation"></div>
+
+    <section aria-labelledby="expertise-title">
+      <div class="section-head">
+        <div class="section-kicker">Uzmanlık Alanları</div>
+        <h2 id="expertise-title" class="section-title">Yüklenici ve Yatırımcı Odaklı Yaklaşım</h2>
+      </div>
+
+      <div class="cards-grid">
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M3 21h18"/>
+              <path d="M5 21V7l7-4 7 4v14"/>
+              <path d="M9 9h1"/>
+              <path d="M14 9h1"/>
+              <path d="M9 13h1"/>
+              <path d="M14 13h1"/>
+              <path d="M9 17h6"/>
+            </svg>
+          </div>
+          <h3>İmarlı Arsa &amp; Proje Geliştirme</h3>
+          <p>
+            Konut, ticari ve karma imarlı parsellerde emsal, imar durumu ve fizibilite ön incelemesi tamamlanmış seçkin portföyler.
+          </p>
+        </article>
+
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M16 3h5v5"/>
+              <path d="M8 3H3v5"/>
+              <path d="M12 22v-8.3a4 4 0 0 0-1.172-2.872L3 3"/>
+              <path d="m15 9 6-6"/>
+              <path d="M14 14h7v7"/>
+              <path d="m14 21 7-7"/>
+            </svg>
+          </div>
+          <h3>Kat Karşılığı &amp; Yatırım Modelleri</h3>
+          <p>
+            Müteahhit ve yüklenici firmaların üretim ölçeğine uygun kat karşılığı, hasılat paylaşımı ve doğrudan satın alma alternatifleri.
+          </p>
+        </article>
+
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+              <path d="m9 12 2 2 4-4"/>
+            </svg>
+          </div>
+          <h3>Veriye Dayalı Şeffaf Süreç</h3>
+          <p>
+            TKGM parsel verileri, güncel e-imar parametreleri ve bölge analizleriyle doğrulanmış kurumsal sunum ve gizlilik odaklı süreç yönetimi.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <section id="iletisim" class="contact-card" aria-labelledby="contact-title">
+      <div class="contact-top">
+        <div>
+          <div class="section-kicker">Doğrudan Kurumsal İletişim</div>
+          <h2 id="contact-title">Portföy Talepleri ve İş Birliği</h2>
+        </div>
+        <div class="location-badge">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/>
+            <circle cx="12" cy="10" r="3"/>
+          </svg>
+          Ankara, Türkiye
+        </div>
+      </div>
+
+      <div class="emails-grid">
+        <div class="email-box">
+          <div class="email-meta">
+            <span class="email-label">Doğrudan Portföy &amp; İş Birliği</span>
+            <a class="email-link" href="mailto:selim@selimozkan.com?subject=Kurumsal%20Arsa%20Portf%C3%B6y%20Talebi">selim@selimozkan.com</a>
+          </div>
+          <button type="button" class="copy-btn" data-copy="selim@selimozkan.com" aria-label="selim@selimozkan.com adresini kopyala">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="9" y="9" width="13" height="13" rx="2" ry="2"/>
+              <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/>
+            </svg>
+            <span>Kopyala</span>
+          </button>
+        </div>
+
+        <div class="email-box">
+          <div class="email-meta">
+            <span class="email-label">Kurumsal Bilgi &amp; Evrak</span>
+            <a class="email-link" href="mailto:info@selimozkan.com?subject=Kurumsal%20Bilgi%20Talebi">info@selimozkan.com</a>
+          </div>
+          <button type="button" class="copy-btn" data-copy="info@selimozkan.com" aria-label="info@selimozkan.com adresini kopyala">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="9" y="9" width="13" height="13" rx="2" ry="2"/>
+              <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/>
+            </svg>
+            <span>Kopyala</span>
+          </button>
+        </div>
+      </div>
+
+      <p class="contact-note">
+        <span>Kurumsal yatırımcı ve yüklenici firmalara özel güncel arsa bilgi dosyaları talep üzerine e-posta yoluyla paylaşılmaktadır.</span>
+      </p>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>© 2026 Selim Özkan — Gayrimenkul &amp; Arsa Portföy Yönetimi. Tüm hakları saklıdır.</p>
+      <p>Ankara &amp; Çevre İller • selimozkan.com</p>
+    </div>
+  </footer>
+
+  <script>
+    document.querySelectorAll('.copy-btn').forEach(function (button) {
+      button.addEventListener('click', function () {
+        var text = button.getAttribute('data-copy');
+        var label = button.querySelector('span');
+        var reset = function () {
+          setTimeout(function () {
+            button.classList.remove('copied');
+            label.textContent = 'Kopyala';
+          }, 1800);
+        };
+
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(text).then(function () {
+            button.classList.add('copied');
+            label.textContent = 'Kopyalandı';
+            reset();
+          });
+        } else {
+          var temp = document.createElement('textarea');
+          temp.value = text;
+          document.body.appendChild(temp);
+          temp.select();
+          document.execCommand('copy');
+          document.body.removeChild(temp);
+          button.classList.add('copied');
+          label.textContent = 'Kopyalandı';
+          reset();
+        }
+      });
+    });
+  </script>
+</body>
+</html>
